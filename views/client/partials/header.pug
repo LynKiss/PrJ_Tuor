@@ -1,31 +1,24 @@
-﻿header.header
+header.header
   .container
     .row.align-items-center
-      .col-12.col-lg-3
+      .col-12.col-lg-4
         .inner-logo
           a(href="/")
-            span.logo-mark M
-            span.logo-text Music App
+            span.logo-mark T
+            span.logo-text Tour Travel
+        p.header-tagline Hanh trinh dep, lich trinh ro, dat tour nhanh.
 
       .col-12.col-lg-5
-        .box-search
-          form(action="/search/result" method="GET")
-            .form-group.d-flex.mb-0
-              input.form-control(
-                type="text"
-                placeholder="Nhap tu khoa..."
-                name="keyword"
-                value=typeof keyword !== "undefined" ? keyword : ""
-              )
-              button.btn.btn-primary(type="submit") Tim
-          .inner-suggest
-
-      .col-12.col-lg-4
         .inner-menu
           ul
             li
-              a(href="/") Trang chủ
+              a(href="/") Trang chu
             li
-              a(href="/topics") Chủ đề
+              a(href="/tours") Danh sach tour
             li
-              a(href="/favorite-songs") <i class="fa-solid fa-heart"></i> Yêu thích 
+              a(href="/categories") Danh muc
+
+      .col-12.col-lg-3
+        .header-contact
+          span.header-contact__label Tu van nhanh
+          a.header-contact__phone(href="tel:19001234") 1900 1234

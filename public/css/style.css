@@ -1,0 +1,540 @@
+body {
+  background: linear-gradient(180deg, #f4f7fb 0%, #eef3f8 100%);
+  color: #1f2937;
+}
+
+a {
+  text-decoration: none;
+}
+
+.header,
+.footer {
+  background: #0f172a;
+  color: #fff;
+}
+
+.header a,
+.footer a {
+  color: #fff;
+}
+
+.header {
+  padding: 18px 0;
+}
+
+.inner-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.inner-logo a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+}
+
+.logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f97316, #fb7185);
+}
+
+.header-tagline {
+  margin: 10px 0 0;
+  max-width: 320px;
+  color: #cbd5e1;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.box-search .form-control {
+  border-radius: 12px 0 0 12px;
+  border: none;
+  min-height: 46px;
+}
+
+.box-search .btn {
+  border-radius: 0 12px 12px 0;
+  padding: 0 18px;
+}
+
+.inner-menu ul,
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.inner-menu {
+  display: flex;
+  justify-content: center;
+}
+
+.inner-menu a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 0 14px;
+  border-radius: 999px;
+  color: #e2e8f0;
+  transition: 0.2s ease;
+}
+
+.inner-menu a:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.header-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.header-contact__label {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.header-contact__phone {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.tour-page {
+  min-height: calc(100vh - 180px);
+}
+
+.box-head {
+  margin-bottom: 24px;
+}
+
+.box-head .inner-title {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  padding-bottom: 10px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.box-head .inner-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 72px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f97316, #ef4444);
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.tour-card {
+  height: 100%;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  overflow: hidden;
+}
+
+.tour-card__content {
+  padding: 24px;
+}
+
+.tour-card__top,
+.tour-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tour-card__top {
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.tour-card__code,
+.tour-card__discount,
+.tour-card__meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tour-card__code {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.tour-card__discount {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.tour-card__title {
+  margin: 0 0 14px;
+  font-size: 22px;
+  line-height: 1.4;
+  color: #111827;
+}
+
+.tour-card__meta {
+  margin-bottom: 14px;
+}
+
+.tour-card__meta span {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.tour-card__desc {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.tour-empty {
+  padding: 56px 24px;
+  text-align: center;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.tour-empty i {
+  margin-bottom: 16px;
+  font-size: 42px;
+  color: #f97316;
+}
+
+.footer {
+  padding: 24px 0;
+}
+
+.footer-brand p {
+  margin: 8px 0 0;
+  color: #cbd5e1;
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 991.98px) {
+  .header .row {
+    gap: 16px;
+  }
+
+  .inner-menu {
+    justify-content: flex-start;
+  }
+
+  .header-contact {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .box-head .inner-title {
+    font-size: 28px;
+  }
+
+  .tour-card__content {
+    padding: 18px;
+  }
+
+  .tour-card__title {
+    font-size: 20px;
+  }
+
+  .inner-menu a {
+    padding: 0 12px;
+  }
+}
+
+.page-intro {
+  max-width: 680px;
+  margin-bottom: 24px;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  display: flex;
+  gap: 18px;
+  padding: 24px;
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.category-card__icon {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fdba74, #fb7185);
+  color: #fff;
+  font-size: 28px;
+}
+
+.category-card__content {
+  flex: 1;
+}
+
+.category-card__title {
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: #111827;
+}
+
+.category-card__desc {
+  margin: 0 0 16px;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.category-card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.category-card__count {
+  color: #f97316;
+  font-weight: 700;
+}
+
+.category-card__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #fff;
+}
+
+.category-item {
+  height: 100%;
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.category-item .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.category-item .card-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-direction: column;
+}
+
+.category-item .card-title {
+  margin-bottom: 0;
+  color: #111827;
+  font-size: 22px;
+}
+
+.tour-card__image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.tour-detail__gallery,
+.tour-detail__info {
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.tour-detail__gallery {
+  padding: 18px;
+}
+
+.tour-detail__slide img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.tour-detail__gallery .mySwiper {
+  margin-top: 16px;
+}
+
+.tour-detail__thumb img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.tour-detail__gallery .swiper-slide {
+  cursor: pointer;
+}
+
+.tour-detail__gallery .mySwiper .swiper-slide {
+  opacity: 0.55;
+}
+
+.tour-detail__gallery .mySwiper .swiper-slide-thumb-active {
+  opacity: 1;
+}
+
+.tour-detail__gallery .swiper-button-next,
+.tour-detail__gallery .swiper-button-prev {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.72);
+  color: #fff;
+}
+
+.tour-detail__gallery .swiper-button-next::after,
+.tour-detail__gallery .swiper-button-prev::after {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.tour-detail__info {
+  padding: 24px;
+}
+
+.tour-detail__title {
+  margin: 0 0 18px;
+  font-size: 32px;
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.tour-detail__line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #334155;
+}
+
+.tour-detail__line i {
+  color: #0f172a;
+  width: 18px;
+}
+
+.tour-detail__price {
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.tour-detail__price--sale {
+  font-size: 32px;
+  color: #dc2626;
+}
+
+.tour-detail__price--old {
+  font-size: 22px;
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+.tour-detail__discount {
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.tour-detail__form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.tour-detail__form .form-control {
+  max-width: 220px;
+}
+
+.tour-detail__form .btn {
+  max-width: 220px;
+  min-height: 44px;
+}
+
+.tour-detail__desc {
+  color: #475569;
+  line-height: 1.7;
+}
+
+.tour-detail__desc p {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 767.98px) {
+  .tour-detail__slide img {
+    height: 240px;
+  }
+
+  .tour-detail__thumb img {
+    height: 72px;
+  }
+}

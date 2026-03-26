@@ -1,7 +1,7 @@
 import { DataTypes } from "sequelize";
 import sequelize from "../config/database";
 
-const Tuor = sequelize.define("tour", {
+const Tuor = sequelize.define("tuor", {
     id: {
         type: DataTypes.INTEGER,
         autoIncrement: true,
@@ -57,8 +57,8 @@ const Tuor = sequelize.define("tour", {
     },
 
 }, {
-    tableName:"tuors",
-    timestamps:true // tự động quản lý 2 cái trường createAt và updateAt
+    tableName: "tours",
+    timestamps: true // tự động quản lý 2 cái trường createAt và updateAt
 
 })
 

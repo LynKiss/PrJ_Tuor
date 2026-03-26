@@ -16,6 +16,9 @@ dotenv.config();
 app.set("views", `${__dirname}/views`);
 app.set("view engine", "pug");
 
+app.use(express.static(`${__dirname}/public`));
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
 clientRoutes(app);
 app.get("/", (req: Request, res: Response) => {
   res.send("Trang chủ");

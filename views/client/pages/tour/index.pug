@@ -1,0 +1,57 @@
+extends ../../layouts/default.pug
+
+include ../../mixins/box-head.pug
+
+block main
+  .tour-page.py-5
+    .container
+      .row.justify-content-center
+        .col-12.col-xl-10
+          +box-head(pageTitle)
+
+          if tours.length > 0
+            .tour-grid
+              each item in tours
+                .tour-card
+                  if item.image
+                    img.tour-card__image(src=item.image, alt=item.title)
+
+                  .tour-card__content
+                    .tour-card__top
+                      span.tour-card__code= item.code || "TOUR"
+                      if item.discount
+                        span.tour-card__discount Giam #{item.discount}%
+
+                    h3.tour-card__title= item.title
+
+                    .tour-card__meta
+                      if item.price_special
+                        span
+                          i.fa-solid.fa-tags
+                          |  #{item.price_special.toLocaleString("vi-VN")}d
+                      else if item.price
+                        span
+                          i.fa-solid.fa-money-bill-wave
+                          |  #{item.price.toLocaleString("vi-VN")}d
+                      if item.stock
+                        span
+                          i.fa-solid.fa-users
+                          |  Con #{item.stock} cho
+                      if item.status
+                        span
+                          i.fa-solid.fa-circle-check
+                          |  #{item.status}
+
+                    if item.information
+                      p.tour-card__desc= item.information
+                    else if item.schedule
+                      p.tour-card__desc= item.schedule
+                    else
+                      p.tour-card__desc Tour chat luong voi lich trinh duoc cap nhat lien tuc.
+
+                    a.btn.btn-primary.mt-3(href=`/tours/detail/${item.slug}`) Xem chi tiet
+          else
+            .tour-empty
+              i.fa-regular.fa-folder-open
+              h3 Chua co tour nao
+              p Du lieu tour se hien thi o day khi duoc them vao he thong.

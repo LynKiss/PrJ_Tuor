@@ -1,0 +1,25 @@
+extends ../../layouts/default.pug
+
+include ../../mixins/box-head.pug
+
+block main
+  .container.my-3
+    .row
+      .col-12
+        +box-head(pageTitle)
+
+    .row
+      if categories.length > 0
+        each item in categories
+          .col-6.mb-3
+            .card.category-item
+              img.card-img-top(src=item.image, alt=item.title)
+              .card-body
+                h5.card-title= item.title
+                a.btn.btn-primary(href=`/tours/${item.slug}`) Xem chi tiết
+      else
+        .col-12
+          .tour-empty
+            i.fa-regular.fa-folder-open
+            h3 Chua co danh muc nao
+            p Danh muc se duoc cap nhat trong thoi gian toi.
