@@ -1,0 +1,78 @@
+extends ../../layouts/default.pug
+
+include ../../mixins/box-head.pug
+
+block main
+  .container.my-3
+    .row
+      .col-12
+        +box-head(pageTitle)
+
+    .row
+      .col-12
+        table.table.table-bordered
+          thead
+            tr
+              th STT
+              th Anh
+              th Tieu de
+              th Gia
+              th So luong
+              th Tong tien
+              th Hanh dong
+          tbody
+            tr
+              td 1
+              td
+                img(
+                  src="https://backend.daca.vn/assets/tour/images/tour-ha-long.jpg"
+                  alt="Tour Ha Long"
+                  width="80px"
+                )
+              td
+                a(href="/tours/detail/tour-ha-long") Tour Ha Long
+              td 1,200,000d
+              td
+                input(
+                  type="number"
+                  name="quantity"
+                  value="1"
+                  min="1"
+                  item-id="tourId"
+                  style="width: 80px"
+                )
+              td 1,200,000d
+              td
+                button.btn.btn-sm.btn-danger Xoa
+
+    .row.mt-4
+      .col-12
+        form(action="#" method="POST" id="form-order")
+          .form-group
+            label(for="fullName") Ho ten
+            input.form-control(
+              type="text"
+              id="fullName"
+              name="fullName"
+              required
+            )
+
+          .form-group
+            label(for="phone") So dien thoai
+            input.form-control(
+              type="text"
+              id="phone"
+              name="phone"
+              required
+            )
+
+          .form-group
+            label(for="note") Ghi chu
+            textarea.form-control(
+              id="note"
+              name="note"
+              rows="2"
+            )
+
+          .form-group
+            button.btn.btn-success.btn-block(type="submit") DAT TOUR

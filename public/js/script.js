@@ -8,8 +8,42 @@ if (!cart) {
   localStorage.setItem("cart", JSON.stringify([]));
 }
 
+// Hien thi tong so luong san pham trong mini-cart
+const showMiniCart = () => {
+  const miniCart = document.querySelector(".mini-cart");
+
+  if (miniCart) {
+    const currentCart = JSON.parse(localStorage.getItem("cart"));
+    const totalQuantity = currentCart.reduce((sum, item) => sum + item.quantity, 0);
+
+    miniCart.innerHTML = totalQuantity;
+  }
+};
+
+showMiniCart();
+
 // Them tour vao cart
 const formAddToCart = document.querySelector("#form-add-to-cart");
+
+const alertAddCartSuccess = () => {
+  const elementAlert = document.querySelector(".alert-add-cart-success");
+
+  if (elementAlert) {
+    elementAlert.classList.remove("alert-hidden");
+
+    setTimeout(() => {
+      elementAlert.classList.add("alert-hidden");
+    }, 3000);
+
+    const closeAlert = elementAlert.querySelector(".close-alert");
+
+    if (closeAlert) {
+      closeAlert.addEventListener("click", () => {
+        elementAlert.classList.add("alert-hidden");
+      });
+    }
+  }
+};
 
 if (formAddToCart) {
   formAddToCart.addEventListener("submit", (event) => {
@@ -43,6 +77,12 @@ if (formAddToCart) {
 
       // Luu lai gio hang sau khi cap nhat
       localStorage.setItem("cart", JSON.stringify(currentCart));
+
+      // Cap nhat lai so luong hien thi o mini-cart
+      showMiniCart();
+
+      // Hien thong bao them gio hang thanh cong
+      alertAddCartSuccess();
     }
   });
 }

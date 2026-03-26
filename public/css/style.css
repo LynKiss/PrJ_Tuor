@@ -97,6 +97,21 @@ a {
   color: #fff;
 }
 
+.mini-cart {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  margin: 0 4px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: #f97316;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
 .header-contact {
   display: flex;
   flex-direction: column;
@@ -527,6 +542,29 @@ a {
 
 .tour-detail__desc p {
   margin-bottom: 12px;
+}
+
+.alert-add-cart-success {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 280px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+}
+
+.alert-hidden {
+  display: none;
+}
+
+.close-alert {
+  margin-left: auto;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1;
 }
 
 @media (max-width: 767.98px) {
